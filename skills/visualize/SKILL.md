@@ -7,9 +7,7 @@ description: Add a correct, minimal visual when a lesson is clearer as a diagram
 
 Use a picture to expose structure that prose would make harder to see. A visual earns its place when it shows shape, direction, containment, sequence, dependency, or geometry; it is not decoration and it should not merely repeat a sentence.
 
-Use the portable capability and fallback rules in [`../subskills/capability-contract.md`](../subskills/capability-contract.md).
-
-The main agent decides what the learner needs to see. When a maker role is available, dispatch the bounded visual-authoring task so the main agent can stay with the teaching plan and learner interaction. Use [`../subskills/delegation.md`](../subskills/delegation.md) for the handoff and return packet.
+The main agent decides what the learner needs to see. When delegated roles are available, hand off bounded authoring and verification work so the main agent can stay with the teaching plan and learner interaction. Keep the concept, brief, and final acceptance with the main agent.
 
 ## Decide whether a visual is warranted
 
@@ -23,10 +21,10 @@ If the answer is no, keep the explanation in prose, equations, or a small table.
 
 ## Choose a representation
 
-Select the simplest representation that preserves the relevant structure. Dispatch one suitable maker per visual when the host supports delegated roles; other renderers and authoring methods are valid when they satisfy the same contract:
+Select the simplest representation that preserves the relevant structure. For a relationship diagram, consult [`references/mermaid-maker.md`](references/mermaid-maker.md); for exact spatial geometry, consult [`references/svg-maker.md`](references/svg-maker.md). Dispatch one suitable maker per visual when the host supports delegated roles; other renderers and authoring methods are valid when they satisfy the same contract:
 
-- **Nodes and relationships:** Mermaid, graph syntax, a flowchart, a dependency map, or a plain-text graph. The delegation protocol routes this work to a relationship-diagram maker when one is available.
-- **Positions and shapes:** SVG, a plotted image, coordinate geometry, a number line, or another precise drawing. The delegation protocol routes this work to a spatial-diagram maker when one is available.
+- **Nodes and relationships:** Mermaid, graph syntax, a flowchart, a dependency map, or a plain-text graph.
+- **Positions and shapes:** SVG, a plotted image, coordinate geometry, a number line, or another precise drawing.
 - **Small, simple comparisons:** Markdown table, aligned text, or a compact annotated equation.
 - **No renderer available:** provide the source in a fenced block plus a concise description and alt text. State that it has not been pixel-verified.
 
@@ -46,7 +44,7 @@ If removing an element leaves the idea unchanged, remove it. A brief with more t
 
 ## Author, render, inspect
 
-The preferred author is a delegated role. The main agent supplies a bounded brief; the child authors and inspects the artifact; the main agent validates the returned status and integrates the result. If no delegated role exists, the main agent or host tool may perform the loop directly:
+The preferred author is a delegated role. The main agent supplies a bounded brief; the child authors and inspects the artifact; the main agent validates the returned status and integrates the result. Use the shared return fields `STATUS`, `ROLE`, `SUMMARY`, `RESULT`, `EVIDENCE`, `CAVEATS`, and `NEXT`. Require `STATUS: complete` and visual inspection evidence before describing an artifact as verified. If no delegated role exists, the main agent or host tool may perform the loop directly:
 
 1. Write the complete source or artifact.
 2. Render it using an available renderer.
@@ -55,7 +53,7 @@ The preferred author is a delegated role. The main agent supplies a bounded brie
 5. Check presentation: nothing overlaps, clips, crowds, or becomes unreadable at the intended size.
 6. Simplify or edit, then render again until the result is correct and clean.
 
-Only call a visual verified when this loop has happened and the return packet records the inspection. If it cannot be rendered or inspected, label it `Verification: unverified` and use a conservative source representation instead.
+Only call a visual verified when this loop has happened and inspection is recorded. If it cannot be rendered or inspected, label it `Verification: unverified` and use a conservative source representation instead.
 
 ## Embed the result
 

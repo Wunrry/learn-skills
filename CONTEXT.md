@@ -1,6 +1,6 @@
 # Learning Skills Context
 
-This repository defines a portable instructional layer for teaching and visual explanation. Its core vocabulary separates policies from the capabilities and roles that a host may use to carry them out. This file is the glossary; execution rules live in the core skills and capability contract.
+This repository defines a portable instructional layer for teaching and visual explanation. Its core vocabulary separates discoverable skills from internal references and host capabilities. This file is the glossary; execution rules live in the core skills and their references.
 
 ## Core language
 
@@ -8,9 +8,9 @@ This repository defines a portable instructional layer for teaching and visual e
 A primary, reusable policy that an agent can invoke for a user-facing task, such as teaching or visualizing.
 _Avoid_: Runtime plugin, extension
 
-**Subskill**:
-A focused behavior contract or role description that a core skill reaches only when a particular branch needs it.
-_Avoid_: Mandatory dependency, implementation
+**Reference**:
+A supporting instruction file inside a skill directory, loaded only when the relevant branch needs it.
+_Avoid_: Standalone skill, discoverable role
 
 **Capability**:
 An action the host can provide, such as asking, grading, researching, rendering, delegating, or persisting.

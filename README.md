@@ -14,23 +14,25 @@ The package is policy-level and runtime-neutral. Host loading, capability mappin
 ```text
 HOST.md
 skills/
-├── teach/SKILL.md
-├── visualize/SKILL.md
-└── subskills/
-    ├── capability-contract.md
-    ├── delegation.md
-    ├── goal-discovery.md
-    ├── quiz.md
-    ├── researcher.md
-    ├── ask-user-question.md
-    ├── markdown-log.md
-    ├── mermaid-maker.md
-    └── svg-maker.md
+├── teach/
+│   ├── SKILL.md
+│   └── references/
+│       ├── capability-contract.md
+│       ├── delegation.md
+│       ├── goal-discovery.md
+│       ├── quiz.md
+│       ├── researcher.md
+│       └── markdown-log.md
+└── visualize/
+    ├── SKILL.md
+    └── references/
+        ├── mermaid-maker.md
+        └── svg-maker.md
 adapters/
 └── capability-adapter.md
 ```
 
-`teach` and `visualize` are the reusable policies. The files in `subskills/` describe optional roles and capabilities. A host may implement those capabilities with native tools, agents, scripts, or plain conversation. `CONTEXT.md` is the terminology glossary; it is not an execution specification.
+`teach` and `visualize` are the only discoverable skills. Their `references/` directories contain supporting instructions loaded only when the relevant branch needs them. A host may implement capabilities with native tools, agents, scripts, or plain conversation. `CONTEXT.md` is the terminology glossary; it is not an execution specification.
 
 ## Using the skills
 
@@ -38,7 +40,7 @@ Load the relevant `SKILL.md` as active instructions and resolve its relative lin
 
 ### Manual installation
 
-Clone the repository, then copy the contents of its `skills/` directory into the host's skill directory. This preserves the expected `skills/<name>/SKILL.md` layout and keeps the relative links to `subskills/` working.
+Clone the repository, then copy the contents of its `skills/` directory into the host's skill directory. This installs the two discoverable skills and their local references, preserving the expected layout and relative links.
 
 ```bash
 git clone https://github.com/Wunrry/learn-skills.git

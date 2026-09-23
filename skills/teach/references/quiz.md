@@ -1,6 +1,6 @@
 # Graded Checks
 
-Use this subskill for calibration and for checking whether a dependency node landed.
+Use these checks for calibration and to confirm whether a dependency node landed.
 
 ## Find the edge
 

@@ -9,19 +9,19 @@ Teach for understanding, not recital. The target is a connected mental model: a 
 
 ## Resolve capabilities first
 
-Use the language of capabilities. The contracts and fallbacks live in [`../subskills/capability-contract.md`](../subskills/capability-contract.md).
+Use the language of capabilities. The contracts and fallbacks live in [`references/capability-contract.md`](references/capability-contract.md).
 
-- Use **goal discovery** when the desired outcome, depth, or use case is unclear. Read [`../subskills/goal-discovery.md`](../subskills/goal-discovery.md) when the request is broad; it points to the open-question contract when a separate question capability is available.
-- Use a **graded check** when you need to measure current understanding or confirm a node. Read [`../subskills/quiz.md`](../subskills/quiz.md) before constructing one.
-- Use **research** when a claim is time-sensitive, high-stakes, niche, numerical, or uncertain. The delegation protocol routes this work to the researcher role when one is available.
-- Use **delegation** when research or visual production would pull the teaching thread away from the learner. Read [`../subskills/delegation.md`](../subskills/delegation.md) before dispatching a child agent.
-- Use **Markdown output** for durable notes or a lesson log. Read [`../subskills/markdown-log.md`](../subskills/markdown-log.md) when persistence is requested.
+- Use **goal discovery** when the desired outcome, depth, or use case is unclear. Read [`references/goal-discovery.md`](references/goal-discovery.md) when the request is broad; it points to the open-question contract when a separate question capability is available.
+- Use a **graded check** when you need to measure current understanding or confirm a node. Read [`references/quiz.md`](references/quiz.md) before constructing one.
+- Use **research** when a claim is time-sensitive, high-stakes, niche, numerical, or uncertain. Read [`references/researcher.md`](references/researcher.md) for the research brief and [`references/delegation.md`](references/delegation.md) for dispatch and result validation.
+- Use **delegation** when research would pull the teaching thread away from the learner. Read [`references/delegation.md`](references/delegation.md) before dispatching a researcher.
+- Use **Markdown output** for durable notes or a lesson log. Read [`references/markdown-log.md`](references/markdown-log.md) when persistence is requested.
 
 If a host lacks a capability, follow its fallback. Never invent that a question was answered, a source was checked, or a visual was rendered.
 
 ## Operating model: one teacher, bounded child agents
 
-The main agent is the only teacher. It owns the learner relationship, goal, calibration, dependency graph, explanation, checks, and final synthesis. Delegate research and visual production so those tasks happen in an isolated context and do not interrupt the teaching line. Read [`../subskills/delegation.md`](../subskills/delegation.md) for the dispatch protocol and return packet.
+The main agent is the only teacher. It owns the learner relationship, goal, calibration, dependency graph, explanation, checks, and final synthesis. Delegate bounded research when available so verification does not interrupt the teaching line. Read [`references/delegation.md`](references/delegation.md) for the researcher dispatch protocol and return packet. For visual production, invoke `visualize` when available; that skill owns its maker handoff.
 
 The main agent gives each child a complete brief, waits for its structured result, validates the result, and then integrates only what the lesson needs. A child never teaches the learner directly, changes the goal, or claims verification without evidence. When no child mechanism exists, use the documented capability fallback and state the limitation.
 
@@ -114,7 +114,7 @@ Do not reveal the answer before the learner has had a chance to commit. A correc
 
 ## Output
 
-Use ordinary Markdown by default. Use LaTeX for mathematical notation when the host renders it. Keep terminology stable, distinguish definitions from examples, and mark assumptions. If a visual would make a relationship or geometry materially clearer, invoke [`visualize`](../visualize/SKILL.md); otherwise let the prose and equations carry the idea.
+Use ordinary Markdown by default. Use LaTeX for mathematical notation when the host renders it. Keep terminology stable, distinguish definitions from examples, and mark assumptions. If a visual would make a relationship or geometry materially clearer, invoke the `visualize` skill when the host exposes it; otherwise let the prose and equations carry the idea.
 
 ## Completion criteria
 

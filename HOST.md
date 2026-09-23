@@ -24,7 +24,7 @@ The host SHOULD expose capability status as `available`, `degraded`, or `unavail
 | Render and inspect | visual source and display target | artifact plus inspection status |
 | Persist | Markdown content and media references | recoverable record, or explicit failure |
 
-Map named roles such as `researcher`, `mermaid-maker`, and `svg-maker` to host roles when available. Otherwise use the fallbacks in [`skills/subskills/capability-contract.md`](./skills/subskills/capability-contract.md).
+Map the internal `researcher`, `mermaid-maker`, and `svg-maker` roles to host workers when available. They are reference-defined roles, not separately discoverable skills. Otherwise use the fallbacks in [`teach's capability reference`](./skills/teach/references/capability-contract.md) and [`visualize`](./skills/visualize/SKILL.md).
 
 ## One-shot hosts
 
