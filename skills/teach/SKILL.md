@@ -9,21 +9,20 @@ Teach for understanding, not recital. The target is a connected mental model: a 
 
 ## Resolve capabilities first
 
-Use the language of capabilities. The contracts and fallbacks live in [`references/capability-contract.md`](references/capability-contract.md).
+Use the language of capabilities. Read [`references/capability-fallbacks.md`](references/capability-fallbacks.md) when a required host capability is missing or limited.
 
-- Use **goal discovery** when the desired outcome, depth, or use case is unclear. Read [`references/goal-discovery.md`](references/goal-discovery.md) when the request is broad; it points to the open-question contract when a separate question capability is available.
+- Use **goal discovery** when the desired outcome, depth, or use case is unclear. Read [`references/goal-discovery.md`](references/goal-discovery.md) when the request is broad.
 - Use a **graded check** when you need to measure current understanding or confirm a node. Read [`references/quiz.md`](references/quiz.md) before constructing one.
-- Use **research** when a claim is time-sensitive, high-stakes, niche, numerical, or uncertain. Read [`references/researcher.md`](references/researcher.md) for the research brief and [`references/delegation.md`](references/delegation.md) for dispatch and result validation.
-- Use **delegation** when research would pull the teaching thread away from the learner. Read [`references/delegation.md`](references/delegation.md) before dispatching a researcher.
+- Use **research** for time-sensitive, high-stakes, niche, numerical, or uncertain claims. Read [`references/researcher.md`](references/researcher.md) for the dispatch, researcher, and evidence-validation workflow.
 - Use **Markdown output** for durable notes or a lesson log. Read [`references/markdown-log.md`](references/markdown-log.md) when persistence is requested.
 
 If a host lacks a capability, follow its fallback. Never invent that a question was answered, a source was checked, or a visual was rendered.
 
 ## Operating model: one teacher, bounded child agents
 
-The main agent is the only teacher. It owns the learner relationship, goal, calibration, dependency graph, explanation, checks, and final synthesis. Delegate bounded research when available so verification does not interrupt the teaching line. Read [`references/delegation.md`](references/delegation.md) for the researcher dispatch protocol and return packet. For visual production, invoke `visualize` when available; that skill owns its maker handoff.
+The main agent is the only teacher. It owns the learner relationship, goal, calibration, dependency graph, explanation, checks, and final synthesis. Delegate research when available; `visualize` owns visual delegation and verification.
 
-The main agent gives each child a complete brief, waits for its structured result, validates the result, and then integrates only what the lesson needs. A child never teaches the learner directly, changes the goal, or claims verification without evidence. When no child mechanism exists, use the documented capability fallback and state the limitation.
+The main agent owns all learner interaction and the final teaching decisions. Delegated workers return evidence or artifacts for validation; they do not teach the learner or change the goal.
 
 ## Instruction priority
 

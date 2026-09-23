@@ -17,8 +17,7 @@ skills/
 ├── teach/
 │   ├── SKILL.md
 │   └── references/
-│       ├── capability-contract.md
-│       ├── delegation.md
+│       ├── capability-fallbacks.md
 │       ├── goal-discovery.md
 │       ├── quiz.md
 │       ├── researcher.md
@@ -64,7 +63,7 @@ There are no required runtime dependencies. The minimum useful implementation is
 3. Preserve the dependency graph: foundations, motivated derivations, and checks stay connected.
 4. Prefer a correct plain-text or source-format visual over an unverified image.
 5. Keep the learner's goal, current level, and requested depth visible throughout the session.
-6. Keep the main agent learner-facing; delegate research and visual production through bounded, verifiable return packets.
+6. Keep the main agent learner-facing; delegate bounded research or visual production and verify returned evidence.
 
 ## Provenance
 

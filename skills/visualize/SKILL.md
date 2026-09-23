@@ -7,7 +7,7 @@ description: Add a correct, minimal visual when a lesson is clearer as a diagram
 
 Use a picture to expose structure that prose would make harder to see. A visual earns its place when it shows shape, direction, containment, sequence, dependency, or geometry; it is not decoration and it should not merely repeat a sentence.
 
-The main agent decides what the learner needs to see. When delegated roles are available, hand off bounded authoring and verification work so the main agent can stay with the teaching plan and learner interaction. Keep the concept, brief, and final acceptance with the main agent.
+The main agent decides what the learner needs to see. When a suitable worker is available, delegate bounded authoring and verification so the main agent can stay with the teaching plan and learner interaction. Keep the concept, brief, and final acceptance with the main agent.
 
 ## Decide whether a visual is warranted
 
@@ -44,7 +44,7 @@ If removing an element leaves the idea unchanged, remove it. A brief with more t
 
 ## Author, render, inspect
 
-The preferred author is a delegated role. The main agent supplies a bounded brief; the child authors and inspects the artifact; the main agent validates the returned status and integrates the result. Use the shared return fields `STATUS`, `ROLE`, `SUMMARY`, `RESULT`, `EVIDENCE`, `CAVEATS`, and `NEXT`. Require `STATUS: complete` and visual inspection evidence before describing an artifact as verified. If no delegated role exists, the main agent or host tool may perform the loop directly:
+The preferred author is a delegated worker. The main agent supplies a bounded brief; the worker authors and inspects the artifact; the main agent validates the result and integrates it. A delegated result includes `STATUS`, `RESULT`, `EVIDENCE`, and `CAVEATS`; require `STATUS: complete` and visual inspection evidence before describing an artifact as verified. If no worker is available, the main agent or host tool may perform the loop directly:
 
 1. Write the complete source or artifact.
 2. Render it using an available renderer.

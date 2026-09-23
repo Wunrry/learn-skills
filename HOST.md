@@ -11,7 +11,7 @@ The host MUST be able to:
 3. expose learner messages to the main teaching agent;
 4. return ordinary Markdown when no renderer, persistence, or child agent exists.
 
-The host SHOULD expose capability status as `available`, `degraded`, or `unavailable`. `degraded` means the capability exists with a documented limitation.
+The host SHOULD expose capability status as `available`, `degraded`, or `unavailable`. `degraded` means the capability exists with a documented limitation. Skills choose their behavior from that status; capability-specific fallbacks live with the relevant skill.
 
 ## Capability mapping
 
@@ -20,11 +20,11 @@ The host SHOULD expose capability status as `available`, `degraded`, or `unavail
 | Goal discovery | open learner question | learner answer or stated assumption |
 | Graded check | question and answer key | learner commitment, result, and feedback |
 | Research | claim, scope, freshness | supported claim, evidence, caveats |
-| Delegation | bounded task packet | structured return packet |
+| Delegation | bounded task packet | worker result with status and evidence |
 | Render and inspect | visual source and display target | artifact plus inspection status |
 | Persist | Markdown content and media references | recoverable record, or explicit failure |
 
-Map the internal `researcher`, `mermaid-maker`, and `svg-maker` roles to host workers when available. They are reference-defined roles, not separately discoverable skills. Otherwise use the fallbacks in [`teach's capability reference`](./skills/teach/references/capability-contract.md) and [`visualize`](./skills/visualize/SKILL.md).
+Map the internal `researcher`, `mermaid-maker`, and `svg-maker` roles to host workers when available. They are reference-defined roles, not separately discoverable skills. `teach` defines research dispatch and fallback behavior; `visualize` defines visual authoring and verification.
 
 ## One-shot hosts
 
