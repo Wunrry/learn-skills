@@ -12,10 +12,6 @@ _Avoid_: Runtime plugin, extension
 A supporting instruction file inside a skill directory, loaded only when the relevant branch needs it.
 _Avoid_: Standalone skill, discoverable role
 
-**Capability**:
-An action the host can provide, such as asking, grading, researching, rendering, delegating, or persisting.
-_Avoid_: Tool name, API
-
 **Adapter**:
 A host-specific implementation that maps a capability contract to tools, agents, scripts, or a user interface.
 _Avoid_: Core skill, teaching rule
